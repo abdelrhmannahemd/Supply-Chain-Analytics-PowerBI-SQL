@@ -1,205 +1,110 @@
 # Supply Chain Analytics Dashboard | Power BI & SQL Server
 
-A comprehensive Supply Chain Analytics project built using **Power BI** and **SQL Server** to analyze operational and financial performance across suppliers, products, transportation, and manufacturing processes.
+## 1. Project Overview
 
-This project demonstrates how business intelligence can transform raw operational data into actionable insights through interactive dashboards and SQL-driven analysis.
+A supply chain analytics project built using **Power BI** and **SQL Server** to analyze operational and financial performance across suppliers, products, transportation, and manufacturing processes. The report contains two focused pages: Overview and Operations.
 
----
+## 2. Business Problem
 
-# Project Overview
+Supply chain teams need visibility into revenue, operational costs, supplier performance, transportation efficiency, manufacturing, and product quality. This project brings these measures together in an interactive report and supports deeper investigation through SQL analysis.
 
-The goal of this project is to monitor and evaluate supply chain performance by analyzing:
+## 3. Project Objectives
 
-- Revenue Performance
-- Operational Costs
-- Product Performance
-- Supplier Performance
-- Transportation Efficiency
-- Manufacturing Performance
-- Product Quality & Inspection Results
+- Monitor revenue and cost performance across product types and locations.
+- Compare supplier costs and quality indicators.
+- Evaluate shipping and manufacturing operations.
+- Analyze inspection results across suppliers.
+- Apply Row-Level Security to restrict supplier-level report visibility.
 
-The dashboard was intentionally designed with **two focused pages** to keep the analysis clear, simple, and business-oriented.
-
----
-
-# Business Objectives
-
-This dashboard helps answer questions such as:
-
-- Which product category generates the highest revenue?
-- Which supplier has the highest operational cost?
-- Which transportation carrier is the most expensive?
-- Which supplier has the highest defect rate?
-- How long does shipping take for each transportation mode?
-- Which locations generate the highest revenue?
-- What is the company's overall Gross Margin?
-- How do inspection results vary across suppliers?
-
----
-
-# Tools & Technologies
+## 4. Tools & Technologies
 
 - Microsoft Power BI
 - SQL Server
 - DAX
 - Power Query
-- Row Level Security (RLS)
+- Row-Level Security (RLS)
 - SQL Window Functions
 - SQL Subqueries
 - Aggregate Functions
 
----
+## 5. Data Preparation & Analysis
 
-# Dashboard Pages
+Power Query was used for data preparation and transformation before building the Power BI report. SQL Server was used to retrieve and analyze data through filtering, aggregations, joins, subqueries, and window functions.
 
-## Overview Dashboard
+SQL topics covered:
+- **Basic SQL:** `SELECT`, `WHERE`, `ORDER BY`, `TOP`, `DISTINCT`
+- **Aggregations:** `SUM()`, `AVG()`, `COUNT()`, `MIN()`, `MAX()`
+- **GROUP BY & HAVING:** Revenue by supplier, cost by product type, average manufacturing cost, and supplier performance
+- **Subqueries:** Products with revenue above average, top-performing products, revenue comparisons, and supplier revenue analysis
+- **Window Functions:** `ROW_NUMBER()` and `RANK()` for supplier and product ranking
 
-This page focuses on business performance through high-level KPIs.
+## 6. Dashboard Features
 
-### KPIs
+The dashboard contains two pages.
 
+### Overview
+
+**KPIs**
 - Total Revenue
 - Total Cost
-- Average Unit Price
 - Gross Margin
 
-### Visualizations
-
+**Visualizations**
 - Revenue by Product Type
 - Total Cost by Supplier
-- Revenue by Customer Segment
+- Revenue by Customer Gender
 - Revenue by Location
 
----
+### Operations
 
-## Operations Dashboard
-
-This page focuses on operational efficiency.
-
-### KPIs
-
+**KPIs**
 - Average Lead Time
 - Average Shipping Time
 - Manufacturing Cost
 - Average Defect Rate
 
-### Visualizations
-
+**Visualizations**
 - Shipping Cost by Carrier
 - Average Shipping Time by Transportation Mode & Supplier
 - Average Defect Rate by Supplier
 - Inspection Results by Supplier
 
----
+### Row-Level Security
 
-# SQL Analysis
+Row-Level Security was implemented to restrict dashboard visibility by supplier, allowing users to access only the data assigned to them.
 
-The project also includes SQL analysis covering:
+## 7. Key KPIs
 
-## Basic SQL
+The following values were verified against the dashboard review:
 
-- SELECT
-- WHERE
-- ORDER BY
-- TOP
-- DISTINCT
+| KPI | Value |
+|---|---:|
+| Total Revenue | 577.60K |
+| Total Cost | 52.92K |
+| Gross Margin | 90.84% |
+| Average Lead Time | 15.96 |
+| Average Shipping Time | 5.75 |
+| Manufacturing Cost | 4.73K |
+| Average Defect Rate | 2.28 |
 
-## Aggregations
+Average Unit Price is not included because its displayed value requires further validation.
 
-- SUM()
-- AVG()
-- COUNT()
-- MIN()
-- MAX()
+## 8. Key Business Insights
 
-## GROUP BY & HAVING
+- Skincare generated the highest revenue among product types (242K).
+- Supplier 1 had the highest total cost (15.5K).
+- Carrier B had the highest shipping cost (237).
+- Supplier 5 recorded the highest average defect rate (2.67).
+- Mumbai (138K) and Kolkata (137K) generated the highest revenue by location.
+- Revenue by customer gender was distributed as Male (51.89%), Female (27.96%), and Non-binary (20.15%).
 
-Business-oriented aggregation queries including:
+## 9. Skills Demonstrated
 
-- Revenue by Supplier
-- Cost by Product Type
-- Average Manufacturing Cost
-- Supplier Performance
-
-## Subqueries
-
-Examples include:
-
-- Products with revenue above average
-- Top-performing products
-- Revenue comparisons
-- Supplier revenue analysis
-
-## Window Functions
-
-Implemented:
-
-- ROW_NUMBER()
-- RANK()
-
-
-Examples:
-
-- Ranking suppliers by revenue
-- Ranking products within each category
-- Top-performing products
-
----
-
-# Row-Level Security (RLS)
-
-Row-Level Security was implemented to restrict dashboard visibility by supplier.
-
-This allows different users to access only the data assigned to them while maintaining data security and confidentiality.
-
----
-
-# Key Business Insights
-
-- Skincare products generate the highest revenue.
-- Supplier 1 contributes the highest operational cost.
-- Carrier B has the highest shipping cost.
-- Supplier 5 records the highest defect rate.
-- Mumbai and Kolkata generate the highest revenue.
-- Shipping performance varies significantly across transportation modes.
-- Inspection outcomes reveal differences in supplier quality performance.
-
----
-
-# Skills Demonstrated
-
-## Power BI
-
-- Data Modeling
-- Data Cleaning with Power Query
-- DAX Measures
-- KPI Cards
-- Interactive Dashboards
-- Navigation Buttons
-- Slicers & Filters
+- Data Preparation with Power Query
+- Data Modeling & DAX
+- Power BI Dashboard Development
+- KPI Design & Business Analysis
+- SQL Querying & Aggregations
+- Joins, Subqueries & Window Functions
 - Row-Level Security (RLS)
-
-## SQL
-
-- Data Retrieval
-- Filtering & Sorting
-- Aggregate Functions
-- GROUP BY & HAVING
-- Subqueries
-- Window Functions
-- ROW_NUMBER()
-- RANK()
-
----
-
-# Business Value
-
-This dashboard enables decision-makers to:
-
-- Monitor supplier performance
-- Evaluate operational efficiency
-- Identify quality issues
-- Compare supplier costs
-- Analyze product performance
-- Support data-driven decision making
-
+- Supplier & Operations Performance Analysis
