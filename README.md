@@ -75,7 +75,7 @@ Row-Level Security was implemented to restrict dashboard visibility by supplier,
 
 ## 7. Key KPIs
 
-The following values were verified against the dashboard review:
+The dashboard reports the following KPI values:
 
 | KPI | Value |
 |---|---:|
@@ -87,7 +87,6 @@ The following values were verified against the dashboard review:
 | Manufacturing Cost | 4.73K |
 | Average Defect Rate | 2.28 |
 
-Average Unit Price is not included because its displayed value requires further validation.
 
 ## 8. Key Business Insights
 
